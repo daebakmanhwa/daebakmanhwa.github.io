@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://daebakmanhwa.github.io/sitemap.xml
